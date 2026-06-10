@@ -1,0 +1,80 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Watch Video</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow-x:hidden;
+}
+
+.video-container{
+    width:100%;
+    max-width:780px;
+}
+
+.video-player{
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:
+        0 0 20px rgba(255,255,255,.03),
+        0 20px 60px rgba(0,0,0,.7);
+}
+
+video{
+    width:100%;
+    display:block;
+    background:#000;
+}
+
+@media(max-width:768px){
+
+    .video-container{
+        max-width:100%;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-container">
+    <div class="video-player">
+
+        <video
+            controls
+            autoplay
+            muted
+            playsinline
+            preload="auto">
+
+            <source
+                src="https://cdn.videy.co/GbvDRQyY1.mp4"
+                type="video/mp4">
+
+        </video>
+
+    </div>
+</div>
+
+</body>
+</html>
+```
